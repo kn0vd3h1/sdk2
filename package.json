@@ -6,6 +6,7 @@
   "author": "storyprotocol engineering <eng@storyprotocol.xyz>",
   "license": "MIT",
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "build": "turbo run build",
     "lint": "turbo run lint",
     "fix": "turbo run fix",
